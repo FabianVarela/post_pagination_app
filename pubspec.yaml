@@ -22,7 +22,7 @@ dependencies:
   go_router: ^18.2.0
   intl: ^0.20.3
   material_hooks: ^0.1.0
-  material_ui: ^1.13.0
+  material_ui: ^1.14.0
   pagination_service:
     path: packages/pagination_service
 
